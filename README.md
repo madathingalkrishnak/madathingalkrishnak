@@ -27,7 +27,7 @@ I build end-to-end ML systems — from messy data to production APIs. Graph reco
 | **[Algorithmic Trading Signals](https://github.com/madathingalkrishnak/algo-trading-signals)** | 71 cross-sectional features from 8 years of OHLCV data. XGBoost ranking with walk-forward validation → +11.2% annualized alpha. | `XGBoost` `pandas` `NumPy` `scikit-learn` |
 | **[Developer Skills Ecosystem](https://github.com/madathingalkrishnak/developer-skills-ecosystem)** | NLP + network analysis on 15K Stack Overflow responses and 303 GitHub profiles. LDA topic modeling + Random Forest → 81.5% role prediction. | `NetworkX` `scikit-learn` `NLP` `LDA` |
 
-> **Note:** Some repos are being cleaned up for public release — if a link 404s, it's coming soon.
+
 
 ---
 
